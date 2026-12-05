@@ -720,6 +720,18 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
 .ag-fc a b{background:#18A3B1}
 .ag-fc .ag-n{display:inline-flex;align-items:center}
 @media (max-width:960px){.chapters .pt-ic{display:none}}
+
+/* 2〜3章 右上：当てはまる制度のアイコン */
+.ic-host{position:relative}
+html.stage .ic-host{position:absolute}
+.ch-ic{position:absolute;top:18px;right:max(16px,env(safe-area-inset-right,0px));display:flex;gap:10px;align-items:flex-start;pointer-events:none}
+.ch-ic span{display:grid;justify-items:center;gap:2px}
+.ch-ic img{width:64px;height:64px}
+.ch-ic small{font-size:12px;font-weight:700;line-height:1.2;color:#1F1F1F;white-space:nowrap}
+html.stage .ch-ic{top:30px;right:60px;gap:16px}
+html.stage .ch-ic img{width:110px;height:110px}
+html.stage .ch-ic small{font-size:18px}
+.stats .num .ab{font-size:.45em;margin:0 .1em 0 0}
 </style>
 </head>
 <body>
@@ -865,8 +877,8 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
       <div class="head"><p class="chap"><i>2</i>ココグラムについて</p><h2 class="title" id="schools-h">数字で見るココグラム</h2></div>
       <dl class="stats">
         <div><dt>校舎数</dt><dd class="num">36<span>校</span><small>2027年1月現在・開校準備中の校舎を含む</small></dd></div>
-        <div><dt>受講生</dt><dd class="num">1,700<span>名</span><small>2027年1月現在</small></dd></div>
-        <div><dt>1校舎あたりの平均受講生数</dt><dd class="num">67<span>名</span><small>開校後1年未満の校舎を除く</small></dd></div>
+        <div><dt>受講生</dt><dd class="num"><span class="ab">約</span>1,700<span>名</span><small>2027年1月現在</small></dd></div>
+        <div><dt>1校舎あたりの平均受講生数</dt><dd class="num"><span class="ab">約</span>67<span>名</span><small>開校後1年未満の校舎を除く</small></dd></div>
         <div><dt>体験会への参加</dt><dd class="num">7,000<span>組超</span><small>2025年1月〜12月実績</small></dd></div>
       </dl>
       </div>
@@ -909,7 +921,8 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
 </section>
 
 <section class="slide" id="studycraft" data-chap="2" aria-labelledby="sc-h">
-  <div class="in">
+  <div class="in ic-host">
+    <div class="ch-ic"><span><img src="images/icon_fc.png" alt="FCオーナー制度" width="512" height="512"></span><span><img src="images/icon_partner.png" alt="パートナー制度" width="512" height="512"></span></div>
     <div class="head"><p class="chap"><i>2</i>ココグラムについて</p><h2 class="title" id="sc-h">教材「スタディクラフト<span class="reg">®</span>」</h2></div>
     <div class="sc-top">
       <div>
@@ -931,20 +944,22 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
 </section>
 
 <section class="slide alt" id="studycraft2" data-chap="2" aria-labelledby="sc2-h">
-  <div class="in">
+  <div class="in ic-host">
+    <div class="ch-ic"><span><img src="images/icon_fc.png" alt="FCオーナー制度" width="512" height="512"></span><span><img src="images/icon_partner.png" alt="パートナー制度" width="512" height="512"></span></div>
     <div class="head"><p class="chap"><i>2</i>ココグラムについて</p><h2 class="title" id="sc2-h">スタディクラフト<span class="reg">®</span>で、学びが続く</h2></div>
     <div class="sc-ways">
-      <figure><img src="images/sc_report.webp" alt="学習の記録が見られるレポートの画面" loading="lazy"><figcaption><b>がんばりの記録</b>進み具合や解いた問題数、続けた日数をレポートで確認できます。</figcaption></figure>
-      <figure><img src="images/hero_06.webp" alt="教室でパソコンに向かう子どもたち" width="640" height="480" loading="lazy"><figcaption><b>教室で学ぶ</b>講師が理解度を確かめながら支え、仲間と一緒だから続けられます。</figcaption></figure>
-      <figure><img src="images/sc_gallery.webp" alt="作品を投稿するギャラリーの画面" loading="lazy"><figcaption><b>発表の場</b>作品をギャラリーに投稿すると、AI先生からコメントが届きます。</figcaption></figure>
-      <figure><img src="images/sc_town.webp" alt="マインクラフトで作った町" loading="lazy"><figcaption><b>自宅でも</b>家でも好きな時間に取り組め、自由課題にもじっくり挑戦できます。</figcaption></figure>
+      <figure><img src="images/sc_report.webp" alt="学習の記録が見られるレポートの画面" loading="lazy"><figcaption><b>がんばりの記録</b>進み具合や解いた問題数、続けた日数をレポートで確認できます。また、自ら授業の振返りコメントを作成します。これも大切な学びのひとつ。</figcaption></figure>
+      <figure><img src="images/hero_06.webp" alt="教室でパソコンに向かう子どもたち" width="640" height="480" loading="lazy"><figcaption><b>教室で学ぶ</b>講師が「本当に理解しているか」を確認しながら教材を進めることで、学習効果を最大化します。</figcaption></figure>
+      <figure><img src="images/sc_gallery.webp" alt="作品を投稿するギャラリーの画面" loading="lazy"><figcaption><b>発表の場</b>がんばった作品をギャラリーに投稿することができます。モチベーションの大きな源泉に。</figcaption></figure>
+      <figure><img src="images/sc_town.webp" alt="マインクラフトで作った町" loading="lazy"><figcaption><b>自宅でも</b>自宅学習、プログラミング以外の学習も可能なので、受講料に対するコストパフォーマンスが上がります。</figcaption></figure>
     </div>
   </div>
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
 <section class="slide alt" id="timetable" data-chap="2" aria-labelledby="tt-h">
-  <div class="in">
+  <div class="in ic-host">
+    <div class="ch-ic"><span><img src="images/icon_fc.png" alt="FCオーナー制度" width="512" height="512"></span></div>
     <div class="head"><p class="chap"><i>2</i>ココグラムについて</p><h2 class="title" id="tt-h">開講曜日・時間割</h2><p class="lead">授業は1回50分、月に2回（隔週）です。</p></div>
     <div class="tt-wrap">
       <table class="tt">
@@ -968,12 +983,13 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
 
 <!-- 3 体験会による入会獲得 -->
 <section class="slide" id="trial-flow" data-chap="3" aria-labelledby="tf-h">
-  <div class="in">
+  <div class="in ic-host">
+    <div class="ch-ic"><span><img src="images/icon_fc.png" alt="FCオーナー制度" width="512" height="512"></span><span><img src="images/icon_partner.png" alt="パートナー制度（オプション）" width="512" height="512"><small>※オプション</small></span></div>
     <div class="head"><p class="chap"><i>3</i>体験会による入会獲得</p><h2 class="title" id="tf-h">体験会</h2><p class="lead">ココグラムでは、必ず無料の体験会に参加いただき、スクールの内容をお子さまと保護者の方にご理解いただいたうえで入会いただいています。</p></div>
     <div class="steps3">
-      <div><i>お子さま</i><b>マイクラプログラミングを体験</b>楽しみながら、ココグラムの授業を体験します。</div>
+      <div><i>お子さま</i><b>プログラミング体験</b>楽しみながら、マイクラを使ったプログラミングを体験します。</div>
       <div><i>保護者の方</i><b>プログラミング教育のお話</b>これからの時代に必要な力と、教室での学び方をご説明します。</div>
-      <div><i>ご案内</i><b>ココグラムとみらいごとラボ</b>通学型のココグラムと、自宅から学べるみらいごとラボをあわせてご案内し、入会につなげます。</div>
+      <div><i>ご案内</i><b>継続学習のご案内</b>ココグラムの授業内容・時間割・料金等をご紹介します。</div>
     </div>
     <div class="photo-pair">
       <img class="photo" src="images/cg014_main.webp" alt="ココグラム新潟校の授業の様子" width="720" height="480" loading="lazy">
@@ -984,7 +1000,8 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
 </section>
 
 <section class="slide alt" id="trial" data-chap="3" aria-labelledby="trial-h">
-  <div class="in">
+  <div class="in ic-host">
+    <div class="ch-ic"><span><img src="images/icon_fc.png" alt="FCオーナー制度" width="512" height="512"></span><span><img src="images/icon_partner.png" alt="パートナー制度（オプション）" width="512" height="512"><small>※オプション</small></span></div>
     <div class="head"><p class="chap"><i>3</i>体験会による入会獲得</p><h2 class="title" id="trial-h">集客ノウハウを、本部がサポート</h2></div>
     <div class="recruit">
       <div class="txt">
@@ -1000,7 +1017,8 @@ html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in
 </section>
 
 <section class="slide" id="gift" data-chap="3" aria-labelledby="gift-h">
-  <div class="in">
+  <div class="in ic-host">
+    <div class="ch-ic"><span><img src="images/icon_fc.png" alt="FCオーナー制度" width="512" height="512"></span><span><img src="images/icon_partner.png" alt="パートナー制度（オプション）" width="512" height="512"><small>※オプション</small></span></div>
     <div class="head"><p class="chap"><i>3</i>体験会による入会獲得</p><h2 class="title" id="gift-h">入会の背中を押す、魅力的な入会特典</h2><p class="lead">再生パソコンのプレゼントが、入会希望者の背中を押します。本部が持つ独自の仕入れルートと中古パソコンの再生技術により、入会したすべての受講生にお渡ししています。</p></div>
     <div class="two" style="align-items:center">
       <div class="pc"><img src="images/deck_pc.webp" alt="入会特典の再生ノートパソコン" width="600" height="600" loading="lazy"></div>
