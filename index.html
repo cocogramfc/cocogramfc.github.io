@@ -708,6 +708,18 @@ html.stage #studycraft .subjects{margin-top:12px}
 .pt-lab{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;align-items:center;background:#FFFFFF!important;box-shadow:inset 0 0 0 2px #FFD400}
 .pt-lab .lab-logo{width:190px;height:auto}
 @media (max-width:560px){.pt-lab{grid-template-columns:1fr}}
+
+/* 章ごとのロゴ（右上）：FCオーナー＝青緑、パートナー＝黄色 */
+.slide[data-chap="4"] .in,.slide[data-chap="5"] .in{position:relative}
+.slide[data-chap="4"] .in::after,.slide[data-chap="5"] .in::after{content:"";position:absolute;top:18px;right:max(16px,env(safe-area-inset-right,0px));width:64px;height:64px;background:url(images/icon_fc.png) center/contain no-repeat;pointer-events:none}
+.slide[data-chap="5"] .in::after{background-image:url(images/icon_partner.png)}
+html.stage .slide[data-chap="4"] .in,html.stage .slide[data-chap="5"] .in{position:absolute}
+html.stage .slide[data-chap="4"] .in::after,html.stage .slide[data-chap="5"] .in::after{top:30px;right:60px;width:110px;height:110px}
+.chapters .ch-fc .pt-ic,.chapters .ch-pt .pt-ic{width:1.5em;height:1.5em;margin:0 -2px 0 0;vertical-align:middle}
+.chapters .ch-fc.on{background:#18A3B1;color:#fff}
+.ag-fc a b{background:#18A3B1}
+.ag-fc .ag-n{display:inline-flex;align-items:center}
+@media (max-width:960px){.chapters .pt-ic{display:none}}
 </style>
 </head>
 <body>
@@ -719,9 +731,8 @@ html.stage #studycraft .subjects{margin-top:12px}
       <li><a href="#hq" data-chap="1"><b>1</b><span>本部の紹介</span></a></li>
       <li><a href="#about" data-chap="2"><b>2</b><span>ココグラムについて</span></a></li>
       <li><a href="#trial-flow" data-chap="3"><b>3</b><span>体験会による入会獲得</span></a></li>
-      <li><a href="#fc" data-chap="4"><b>4</b><span>FCオーナー制度</span></a></li>
-      <li><a href="#model" data-chap="5"><b>5</b><span>収支モデル</span></a></li>
-      <li><a href="#pt" data-chap="6" class="ch-pt"><b>6</b><span>パートナー制度</span></a></li>
+      <li><a href="#fc" data-chap="4" class="ch-fc"><b>4</b><img class="pt-ic" src="images/icon_fc.png" alt="" width="512" height="512"><span>FCオーナー制度</span></a></li>
+      <li><a href="#pt" data-chap="4" class="ch-pt"><b>5</b><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512"><span>パートナー制度</span></a></li>
     </ol>
   </div>
 </nav>
@@ -774,9 +785,8 @@ html.stage #studycraft .subjects{margin-top:12px}
       <li><a href="#hq"><b>1</b>本部の紹介<small>会社概要・沿革</small></a></li>
       <li><a href="#about"><b>2</b>ココグラムについて<small>教室・教材・時間割</small></a></li>
       <li><a href="#trial-flow"><b>3</b>体験会による入会獲得<small>集客・入会特典</small></a></li>
-      <li><a href="#fc"><b>4</b>FCオーナー制度<small>特徴・費用・ロイヤリティ</small></a></li>
-      <li><a href="#model"><b>5</b>収支モデル<small>受入人数・収支</small></a></li>
-      <li class="ag-pt"><a href="#pt"><b>6</b><span class="ag-n"><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度</span><small>教材のご利用・費用・FCとの違い</small></a></li>
+      <li class="ag-fc"><a href="#fc"><b>4</b><span class="ag-n"><img class="pt-ic" src="images/icon_fc.png" alt="" width="512" height="512">FCオーナー制度</span><small>特徴・費用・収支モデル</small></a></li>
+      <li class="ag-pt"><a href="#pt"><b>5</b><span class="ag-n"><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度</span><small>教材のご利用・費用・FCとの違い</small></a></li>
     </ol>
     <img class="illus-img" src="images/school_lesson_woman_color.png" alt="黒板の前で説明する講師と、話を聞く人たちのイラスト" width="764" height="587" loading="lazy">
     </div>
@@ -1159,9 +1169,9 @@ html.stage #studycraft .subjects{margin-top:12px}
 </section>
 
 <!-- 5 収支モデル -->
-<section class="slide" id="model" data-chap="5" aria-labelledby="model-h">
+<section class="slide" id="model" data-chap="4" aria-labelledby="model-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>5</i>収支モデル</p><h2 class="title" id="model-h">教室の受け入れ人数</h2></div>
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="model-h">教室の受け入れ人数</h2></div>
     <div class="cap">
       <div>
         <p class="kicker">（例）教室の広さと座席</p>
@@ -1214,9 +1224,9 @@ html.stage #studycraft .subjects{margin-top:12px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide alt" id="pl" data-chap="5" aria-labelledby="pl-h">
+<section class="slide alt" id="pl" data-chap="4" aria-labelledby="pl-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>5</i>収支モデル</p><h2 class="title" id="pl-h">収支モデル（収入）</h2><p class="lead">受講料の合計から、ロイヤリティを差し引いた額が加盟店様側の収入です。</p></div>
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="pl-h">収支モデル（収入）</h2><p class="lead">受講料の合計から、ロイヤリティを差し引いた額が加盟店様側の収入です。</p></div>
     <div class="pl1-grid">
       <div class="money-wrap">
         <table class="money">
@@ -1237,9 +1247,9 @@ html.stage #studycraft .subjects{margin-top:12px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide" id="pl2" data-chap="5" aria-labelledby="pl2-h">
+<section class="slide" id="pl2" data-chap="4" aria-labelledby="pl2-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>5</i>収支モデル</p><h2 class="title" id="pl2-h">収支モデル（費用と粗利益）</h2></div>
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="pl2-h">収支モデル（費用と粗利益）</h2></div>
     <div class="money-grid">
       <div class="money-wrap">
         <table class="money">
@@ -1268,9 +1278,9 @@ html.stage #studycraft .subjects{margin-top:12px}
 
 
 <!-- 6 パートナー制度（教材のご利用） -->
-<section class="slide pw" id="pt" data-chap="6" aria-labelledby="pt1-h">
+<section class="slide pw" id="pt" data-chap="5" aria-labelledby="pt1-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>6</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt1-h">パートナー制度とは</h2><p class="lead">教材「スタディクラフト<span class="reg">®</span>」と、指導ノウハウをご提供します。マイクラと学ぶ教材を教室運営に使いたい方のための制度で、既存で教室を運営している方もご利用いただけます。</p></div>
+    <div class="head"><p class="chap"><i>5</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt1-h">パートナー制度とは</h2><p class="lead">教材「スタディクラフト<span class="reg">®</span>」と、指導ノウハウをご提供します。マイクラと学ぶ教材を教室運営に使いたい方のための制度で、既存で教室を運営している方もご利用いただけます。</p></div>
     <div class="pt-offer">
       <article><span class="n">1</span><h3>教材の提供と更新</h3><p>スタディクラフト<span class="reg">®</span>を、本部が更新し続けます。プログラミングに加えて、英語・算数・理科・社会も学べます。</p></article>
       <article><span class="n">2</span><h3>研修・指導ノウハウ</h3><p>FCオーナーと同じ研修で、教材の価値を最大限引き出す指導ノウハウをご提供します。研修に追加費用はかかりません。</p></article>
@@ -1282,9 +1292,9 @@ html.stage #studycraft .subjects{margin-top:12px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide pw alt" id="pt-trust" data-chap="6" aria-labelledby="pt2-h">
+<section class="slide pw alt" id="pt-trust" data-chap="5" aria-labelledby="pt2-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>6</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt2-h">指導ノウハウとともに、教室の信頼を高める</h2></div>
+    <div class="head"><p class="chap"><i>5</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt2-h">指導ノウハウとともに、教室の信頼を高める</h2></div>
     <div class="pt-trust">
       <div class="pt-pts">
         <div class="box"><h3><i>1</i>教材だけでなく、指導ノウハウも</h3><p>全国の教室で積み重ねてきた指導のノウハウを研修でお伝えし、学習の質を高めます。</p></div>
@@ -1309,9 +1319,9 @@ html.stage #studycraft .subjects{margin-top:12px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide pw" id="pt-fee" data-chap="6" aria-labelledby="pt3-h">
+<section class="slide pw" id="pt-fee" data-chap="5" aria-labelledby="pt3-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>6</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt3-h">パートナー制度の費用</h2></div>
+    <div class="head"><p class="chap"><i>5</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt3-h">パートナー制度の費用</h2></div>
     <div class="cond">
       <div class="cond-left">
         <div class="box">
@@ -1354,9 +1364,9 @@ html.stage #studycraft .subjects{margin-top:12px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide pw alt" id="pt-cmp" data-chap="6" aria-labelledby="pt4-h">
+<section class="slide pw alt" id="pt-cmp" data-chap="5" aria-labelledby="pt4-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>6</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt4-h">FCオーナーとの違い</h2><p class="lead">教室の状況に合わせて、選べます。</p></div>
+    <div class="head"><p class="chap"><i>5</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt4-h">FCオーナーとの違い</h2><p class="lead">教室の状況に合わせて、選べます。</p></div>
     <table class="cmp2">
       <colgroup><col style="width:15%"><col style="width:42.5%"><col style="width:42.5%"></colgroup>
       <thead><tr><th></th><th class="fc"><img class="pt-ic" src="images/icon_fc.png" alt="" width="512" height="512">FCオーナー</th><th class="pt"><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度</th></tr></thead>
@@ -1379,9 +1389,9 @@ html.stage #studycraft .subjects{margin-top:12px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide pw" id="pt-flow" data-chap="6" aria-labelledby="pt5-h">
+<section class="slide pw" id="pt-flow" data-chap="5" aria-labelledby="pt5-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>6</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt5-h">導入までの流れ</h2><p class="lead">まずはお気軽にご相談ください。ご相談のみの方も大歓迎です。</p></div>
+    <div class="head"><p class="chap"><i>5</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt5-h">導入までの流れ</h2><p class="lead">まずはお気軽にご相談ください。ご相談のみの方も大歓迎です。</p></div>
     <ol class="pt-steps">
       <li><span>STEP 1</span><b>説明会・ご相談</b><p>フォームからお申し込み</p></li>
       <li><span>STEP 2</span><b>オンライン相談</b><p>ご要望を伺い、詳細をご説明します</p></li>
