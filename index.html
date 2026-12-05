@@ -732,6 +732,15 @@ html.stage .ch-ic{top:30px;right:60px;gap:16px}
 html.stage .ch-ic img{width:110px;height:110px}
 html.stage .ch-ic small{font-size:18px}
 .stats .num .ab{font-size:.45em;margin:0 .1em 0 0}
+
+/* FCオーナーの「開校までの流れ」：7ステップ・青緑 */
+.fc-steps{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:28px}
+.fc-steps li{background:#FFFFFF;box-shadow:0 0 0 1px var(--line);padding:22px 16px}
+.fc-steps li+li::before{border-color:#18A3B1}
+.fc-steps span{color:#18A3B1}
+.fc-steps b{font-size:22px}
+.fc-steps p{font-size:17px}
+@media (max-width:1199px){html:not(.stage) .fc-steps{grid-template-columns:repeat(4,minmax(0,1fr))}html:not(.stage) .fc-steps li:nth-child(5)::before{display:none}}
 </style>
 </head>
 <body>
@@ -1296,6 +1305,21 @@ html.stage .ch-ic small{font-size:18px}
 
 
 <!-- 6 パートナー制度（教材のご利用） -->
+<section class="slide alt" id="fc-flow" data-chap="4" aria-labelledby="fcf-h">
+  <div class="in">
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度</p><h2 class="title" id="fcf-h">開校までの流れ</h2><p class="lead">まずはお気軽に説明会にお申し込みください。ご相談のみの方も大歓迎です。</p></div>
+    <ol class="pt-steps fc-steps">
+      <li><span>STEP 1</span><b>FC説明会</b><p>オンラインで約60分</p></li>
+      <li><span>STEP 2</span><b>エントリー</b><p>検討のご意思をお知らせ</p></li>
+      <li><span>STEP 3</span><b>個別相談・審査</b><p>書類と面接で審査します</p></li>
+      <li><span>STEP 4</span><b>ご契約</b><p>加盟のご契約を結びます</p></li>
+      <li><span>STEP 5</span><b>研修</b><p>運営と指導を学びます</p></li>
+      <li><span>STEP 6</span><b>会場準備・体験会</b><p>本部と一緒に準備します</p></li>
+      <li><span>STEP 7</span><b>開校</b><p>校舎のスタートです</p></li>
+    </ol>
+  </div>
+  <span class="pgno" aria-hidden="true"></span>
+</section>
 <section class="slide pw" id="pt" data-chap="5" aria-labelledby="pt1-h">
   <div class="in">
     <div class="head"><p class="chap"><i>5</i><img class="pt-ic" src="images/icon_partner.png" alt="" width="512" height="512">パートナー制度<small class="ann">（教材のご利用）</small></p><h2 class="title" id="pt1-h">パートナー制度とは</h2><p class="lead">教材「スタディクラフト<span class="reg">®</span>」と、指導ノウハウをご提供します。マイクラと学ぶ教材を教室運営に使いたい方のための制度で、既存で教室を運営している方もご利用いただけます。</p></div>
