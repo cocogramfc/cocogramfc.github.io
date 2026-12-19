@@ -756,11 +756,13 @@ html.stage #pc-fee .cond{grid-template-columns:1fr 1fr}
 .money.yr tr.sum td{font-size:26px;background:var(--peach-soft)}
 .yr-notes{margin-top:14px}
 .yr-notes p{font-size:16px;line-height:1.6;margin:0}
-html.stage #pl3 .money td{padding:5px 16px;font-size:21px;line-height:1.3;height:auto}
-html.stage #pl3 .money th{padding:6px 14px;line-height:1.3}
+html.stage [id^=pl3] .money td{padding:5px 16px;font-size:21px;line-height:1.3;height:auto}
+html.stage [id^=pl3] .money th{padding:6px 14px;line-height:1.3}
 .yr-sub{display:block;font-size:22px;font-weight:500;margin-top:6px;letter-spacing:.04em}
-html.stage #pl3 .yr-notes{padding-right:280px}
-html.stage #pl3 .head{margin-bottom:14px}
+html.stage [id^=pl3] .yr-notes{padding-right:280px}
+html.stage [id^=pl3] .head{margin-bottom:14px}
+.money.yr th small{font-size:15px;line-height:1.45;margin-top:2px}
+.money.yr td{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -1352,27 +1354,55 @@ html.stage #pl3 .head{margin-bottom:14px}
   <span class="pgno" aria-hidden="true"></span>
 </section>
 
-<section class="slide" id="pl3" data-chap="4" aria-labelledby="pl3-h">
+<section class="slide" id="pl3a" data-chap="4" aria-labelledby="pl3a-h">
   <div class="in">
-    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="pl3-h">収支モデル（年間の見通し）<small class="yr-sub">1年目50人・2年目80人・3年目100人の場合</small></h2></div>
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="pl3a-h">収支モデル（年間の見通し）<small class="yr-sub">モデル1：1年目30人・2年目40人・3年目50人の場合</small></h2></div>
     <div class="money-wrap">
     <table class="money yr num">
-      <thead><tr><th></th><th>1年目</th><th>2年目</th><th>3年目</th><th>4年目以降<small>（毎年）</small></th></tr></thead>
-      <tbody>
-        <tr class="ppl"><td class="l">受講生（年度末）</td><td>50人</td><td>80人</td><td>100人</td><td>100人</td></tr>
-        <tr class="ppl"><td class="l">新規入会<small>（うち退会の補充）</small></td><td>50人</td><td>33人<small>（3人）</small></td><td>24人<small>（4人）</small></td><td>5人<small>（5人）</small></td></tr>
-        <tr><td class="l">① 受講料収入<small>（ロイヤリティ差し引き後）</small></td><td>2,593,500</td><td>5,261,100</td><td>6,965,400</td><td>7,980,000</td></tr>
-        <tr><td class="l">② 入会金・PCサポート料</td><td>650,000</td><td>570,000</td><td>540,000</td><td>350,000</td></tr>
-        <tr><td class="l">③ 運営費<small>（会場・人件費・その他）</small></td><td>▲2,939,250</td><td>▲3,752,000</td><td>▲3,752,000</td><td>▲4,610,000</td></tr>
-        <tr><td class="l">④ 入会特典のパソコン購入代</td><td>▲1,200,000</td><td>▲792,000</td><td>▲576,000</td><td>▲120,000</td></tr>
-        <tr class="sum"><td class="l">年間の粗利益（①〜④の合計）</td><td>▲895,750</td><td>1,287,100</td><td>3,177,400</td><td>3,600,000</td></tr>
-      </tbody>
+      <thead><tr><th></th><th>1年目<small>スタッフ1名・会場500円／時<br>授業 月4日・体験会 年27日</small></th><th>2年目<small>スタッフ2名・会場500円／時<br>授業 月4日・体験会 年8日</small></th><th>3年目<small>スタッフ2名・会場800円／時<br>授業 月4日・体験会 年8日</small></th></tr></thead>
+      <tbody><tr class="ppl"><td class="l">受講生（年度末）</td><td>30人</td><td>40人</td><td>50人</td></tr><tr><td class="l">① 受講料収入<small>（ロイヤリティ差し引き後）</small></td><td>1,556,100</td><td>2,741,700</td><td>3,482,700</td></tr><tr><td class="l">② 入会金・PCサポート料</td><td>390,000</td><td>240,000</td><td>270,000</td></tr><tr><td class="l">③ 運営費<small>（会場・人件費・その他）</small></td><td>▲1,781,250</td><td>▲1,954,000</td><td>▲2,114,800</td></tr><tr><td class="l">④ 入会特典のパソコン購入代</td><td>▲720,000</td><td>▲288,000</td><td>▲288,000</td></tr><tr class="sum"><td class="l">年間の粗利益</td><td>▲555,150</td><td>739,700</td><td>1,349,900</td></tr></tbody>
     </table>
     </div>
     <div class="yr-notes">
       <p>※金額の単位は円・税抜。1年目の平均受講生は、既存校舎の実績（26校の開校12か月目の平均：約57人）をもとに算出。</p>
-      <p>※ロイヤリティは35％（4年目以降は合計100人のため30％）。入会金10,000円・PCサポート料3,000円／年・パソコン約24,000円で計算。</p>
-      <p>※運営費は、授業日（1年目：土曜のみ月4日・スタッフ2名、2〜3年目：月6日・3名、4年目以降：月6日・4名）に、体験会の日（1年目27日・2年目以降8日、8.5時間・授業の人数＋1名）と振替専用日（月1日・5時間）を加えています。2年目以降は毎年5％の退会を、体験会からの入会で補う想定です。</p>
+      <p>※ロイヤリティは35％。入会金10,000円・PCサポート料3,000円／年・パソコン約24,000円で計算。2年目以降は毎年、受講生の5％が退会し、体験会からの入会で補う想定です。</p>
+      <p>※運営費は、授業日（8.5時間）、体験会の日（8.5時間・授業の人数＋1名）、振替専用日（月1日・5時間）の会場費・人件費（時給1,300円）と、その他（月30,000円）の合計です。</p>
+      <p>※初期費用（約40〜50万円）は含みません。記載の数値は既存校舎の実績にもとづく想定値であり、新しく開校する校舎の実績や収益を保証するものではありません。</p>
+    </div>
+  </div>
+  <span class="pgno" aria-hidden="true"></span>
+</section>
+<section class="slide" id="pl3b" data-chap="4" aria-labelledby="pl3b-h">
+  <div class="in">
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="pl3b-h">収支モデル（年間の見通し）<small class="yr-sub">モデル2：1年目50人・2年目60人・3年目70人の場合</small></h2></div>
+    <div class="money-wrap">
+    <table class="money yr num">
+      <thead><tr><th></th><th>1年目<small>スタッフ2名・会場800円／時<br>授業 月4日・体験会 年27日</small></th><th>2年目<small>スタッフ3名・会場800円／時<br>授業 月4日・体験会 年8日</small></th><th>3年目<small>スタッフ3名・会場1,000円／時<br>授業 月4日・体験会 年8日</small></th></tr></thead>
+      <tbody><tr class="ppl"><td class="l">受講生（年度末）</td><td>50人</td><td>60人</td><td>70人</td></tr><tr><td class="l">① 受講料収入<small>（ロイヤリティ差し引き後）</small></td><td>2,593,500</td><td>4,223,700</td><td>4,964,700</td></tr><tr><td class="l">② 入会金・PCサポート料</td><td>650,000</td><td>310,000</td><td>340,000</td></tr><tr><td class="l">③ 運営費<small>（会場・人件費・その他）</small></td><td>▲2,799,750</td><td>▲2,738,800</td><td>▲2,846,000</td></tr><tr><td class="l">④ 入会特典のパソコン購入代</td><td>▲1,200,000</td><td>▲312,000</td><td>▲312,000</td></tr><tr class="sum"><td class="l">年間の粗利益</td><td>▲756,250</td><td>1,482,900</td><td>2,146,700</td></tr></tbody>
+    </table>
+    </div>
+    <div class="yr-notes">
+      <p>※金額の単位は円・税抜。1年目の平均受講生は、既存校舎の実績（26校の開校12か月目の平均：約57人）をもとに算出。</p>
+      <p>※ロイヤリティは35％。入会金10,000円・PCサポート料3,000円／年・パソコン約24,000円で計算。2年目以降は毎年、受講生の5％が退会し、体験会からの入会で補う想定です。</p>
+      <p>※運営費は、授業日（8.5時間）、体験会の日（8.5時間・授業の人数＋1名）、振替専用日（月1日・5時間）の会場費・人件費（時給1,300円）と、その他（月30,000円）の合計です。</p>
+      <p>※初期費用（約40〜50万円）は含みません。記載の数値は既存校舎の実績にもとづく想定値であり、新しく開校する校舎の実績や収益を保証するものではありません。</p>
+    </div>
+  </div>
+  <span class="pgno" aria-hidden="true"></span>
+</section>
+<section class="slide" id="pl3c" data-chap="4" aria-labelledby="pl3c-h">
+  <div class="in">
+    <div class="head"><p class="chap"><i>4</i>FCオーナー制度｜収支モデル</p><h2 class="title" id="pl3c-h">収支モデル（年間の見通し）<small class="yr-sub">モデル3：1年目70人・2年目80人・3年目90人の場合</small></h2></div>
+    <div class="money-wrap">
+    <table class="money yr num">
+      <thead><tr><th></th><th>1年目<small>スタッフ3名・会場1,000円／時<br>授業 月4日・体験会 年27日</small></th><th>2年目<small>スタッフ3名・会場1,000円／時<br>授業 月6日・体験会 年8日</small></th><th>3年目<small>スタッフ4名・会場1,000円／時<br>授業 月6日・体験会 年8日</small></th></tr></thead>
+      <tbody><tr class="ppl"><td class="l">受講生（年度末）</td><td>70人</td><td>80人</td><td>90人</td></tr><tr><td class="l">① 受講料収入<small>（ロイヤリティ差し引き後）</small></td><td>3,630,900</td><td>5,705,700</td><td>6,446,700</td></tr><tr><td class="l">② 入会金・PCサポート料</td><td>910,000</td><td>380,000</td><td>410,000</td></tr><tr><td class="l">③ 運営費<small>（会場・人件費・その他）</small></td><td>▲3,748,500</td><td>▲3,752,000</td><td>▲4,610,000</td></tr><tr><td class="l">④ 入会特典のパソコン購入代</td><td>▲1,680,000</td><td>▲336,000</td><td>▲336,000</td></tr><tr class="sum"><td class="l">年間の粗利益</td><td>▲887,600</td><td>1,997,700</td><td>1,910,700</td></tr></tbody>
+    </table>
+    </div>
+    <div class="yr-notes">
+      <p>※金額の単位は円・税抜。1年目の平均受講生は、既存校舎の実績（26校の開校12か月目の平均：約57人）をもとに算出。</p>
+      <p>※ロイヤリティは35％。入会金10,000円・PCサポート料3,000円／年・パソコン約24,000円で計算。2年目以降は毎年、受講生の5％が退会し、体験会からの入会で補う想定です。</p>
+      <p>※運営費は、授業日（8.5時間）、体験会の日（8.5時間・授業の人数＋1名）、振替専用日（月1日・5時間）の会場費・人件費（時給1,300円）と、その他（月30,000円）の合計です。</p>
       <p>※初期費用（約40〜50万円）は含みません。記載の数値は既存校舎の実績にもとづく想定値であり、新しく開校する校舎の実績や収益を保証するものではありません。</p>
     </div>
   </div>
